@@ -1,7 +1,7 @@
 // Package network serves the capability type `network`: a network that several deployments share.
 //
 // cmd/serve starts the server as a process of its own. A charly binary that carries the plugin calls NewServer in
-// its own process (D-CORE-4, D-PROTO-3).
+// its own process.
 package network
 
 import (
